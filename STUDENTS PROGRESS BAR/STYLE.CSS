@@ -1,0 +1,137 @@
+/* ===== BODY BACKGROUND ===== */
+body {
+  font-family: Arial, sans-serif;
+
+  /* Dark Blue Animated Gradient */
+  background: linear-gradient(135deg, #00112b, #00204a, #003366, #001a33);
+  background-size: 400% 400%;
+  animation: gradientMove 12s ease infinite;
+
+  margin: 0;
+  padding: 20px;
+  color: #fff;
+}
+
+/* Gradient Animation */
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ===== LEADERBOARD CONTAINER ===== */
+.leaderboard {
+  max-width: 500px;
+  margin: auto;
+}
+
+/* ===== TABS ===== */
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.tab {
+  flex: 1;
+  padding: 10px;
+  background: #222;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 8px;
+  color: #ccc;
+}
+
+.tab.active {
+  background: #007bff;
+  color: #fff;
+}
+
+/* ===== TOP 3 STUDENTS ===== */
+.top-three {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.student {
+  text-align: center;
+  color: white;
+}
+
+.student img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 3px solid #444;
+}
+
+.student.first img {
+  width: 100px;
+  height: 100px;
+  border: 3px solid gold;
+}
+
+.crown {
+  font-size: 25px;
+  margin: 0;
+}
+
+.section-title {
+  margin-bottom: 10px;
+  font-weight: bold;
+  color: #fff;
+}
+
+/* ===== STUDENT ROWS ===== */
+.row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  background: #1a1a1a;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #000;
+}
+
+.avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 2px solid #333;
+}
+
+.info {
+  flex: 1;
+  margin-left: 10px;
+}
+
+/* ===== PROGRESS BAR ===== */
+.bar {
+  width: 100%;
+  height: 10px;
+  background: #333;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  width: 0%;
+  background: #00aaff;
+  border-radius: 5px;
+  transition: width 1s;
+}
+
+/* ===== POINTS / LOSS ===== */
+.points {
+  font-weight: bold;
+  color: #4cff4c;
+  margin-left: 10px;
+}
+
+.loss {
+  color: #ff4c4c;
+  margin-left: 10px;
+}

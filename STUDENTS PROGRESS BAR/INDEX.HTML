@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Students Leaderboard </title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="leaderboard">
+
+  <!-- Tabs -->
+  <div class="tabs">
+    <button class="tab active" data-tab="today">TODAY</button>
+    <button class="tab" data-tab="week">WEEK</button>
+    <button class="tab" data-tab="month">MONTH</button>
+  </div>
+
+  <!-- Top 3 -->
+  <div class="top-three">
+
+    <!-- Rank 2 -->
+    <div class="student second">
+      <p class="rank">2</p>
+      <img src="https://t3.ftcdn.net/jpg/10/24/11/58/360_F_1024115848_VTfuHjHj9UVVvrUOaDQqm2clMspgRnGs.jpg">
+      <h4>Kowshika</h4>
+    </div>
+
+    <!-- Rank 1 -->
+    <div class="student first">
+      <p class="crown">👑</p>
+      <p class="rank">1</p>
+      <img src="https://t4.ftcdn.net/jpg/09/55/69/87/360_F_955698734_605ipMO6Jrvh7ETAZpzfD9InRwnpOkVh.jpg">
+      <h4>Charani</h4>
+    </div>
+
+    <!-- Rank 3 -->
+    <div class="student third">
+      <p class="rank">3</p>
+      <img src="https://img.freepik.com/free-vector/cheerful-young-girl-vector-portrait_1308-165578.jpg">
+      <h4>Sravani</h4>
+    </div>
+  </div>
+
+  <h3 class="section-title">STUDENTS PROGRESS</h3>
+
+  <!-- STUDENTS LIST -->
+  <div class="list">
+
+    <!-- Kowshika -->
+    <div class="row">
+      <img src="https://t3.ftcdn.net/jpg/10/24/11/58/360_F_1024115848_VTfuHjHj9UVVvrUOaDQqm2clMspgRnGs.jpg" class="avatar">
+      <div class="info">
+        <h4>Kowshika</h4>
+
+        <div class="bar">
+          <div class="fill"
+            data-today="70" data-week="80" data-month="85"
+            data-pointstoday="+70" data-pointsweek="+80" data-pointsmonth="+85"
+            data-losstoday="-12" data-lossweek="-15" data-lossmonth="-10"></div>
+        </div>
+      </div>
+
+      <span class="points">+70</span>
+      <span class="loss">-12</span>
+    </div>
+
+    <!-- Charani -->
+    <div class="row">
+      <img src="https://t4.ftcdn.net/jpg/09/55/69/87/360_F_955698734_605ipMO6Jrvh7ETAZpzfD9InRwnpOkVh.jpg" class="avatar">
+      <div class="info">
+        <h4>Charani</h4>
+
+        <div class="bar">
+          <div class="fill"
+            data-today="98" data-week="99" data-month="100"
+            data-pointstoday="+98" data-pointsweek="+99" data-pointsmonth="+100"
+            data-losstoday="-10" data-lossweek="-12" data-lossmonth="-8"></div>
+        </div>
+      </div>
+
+      <span class="points">+98</span>
+      <span class="loss">-10</span>
+    </div>
+
+    <!-- Sravani -->
+    <div class="row">
+      <img src="https://img.freepik.com/free-vector/cheerful-young-girl-vector-portrait_1308-165578.jpg" class="avatar">
+      <div class="info">
+        <h4>Sravani</h4>
+
+        <div class="bar">
+          <div class="fill"
+            data-today="75" data-week="88" data-month="90"
+            data-pointstoday="+75" data-pointsweek="+88" data-pointsmonth="+90"
+            data-losstoday="-20" data-lossweek="-18" data-lossmonth="-15"></div>
+        </div>
+      </div>
+
+      <span class="points">+75</span>
+      <span class="loss">-20</span>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
