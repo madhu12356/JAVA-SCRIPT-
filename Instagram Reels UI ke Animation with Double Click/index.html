@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Reels UI Popup Comments</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="phone">
+    <div class="media" id="media">
+      <img id="reelImage"
+        src="https://i.pinimg.com/originals/ef/c3/b1/efc3b1b5ee38120ff18d5d27032c5462.jpg"
+        alt="Reel"/>
+
+      <div class="topbar">Reels</div>
+
+      <div class="actions">
+      <div class="btn like-btn" id="likeBtn">❤️</div>
+      <div id="likeCount">0Likes</div> <!-- Add this -->
+      <div class="btn comment-btn" id="commentBtn">💬</div>
+     <div class="btn share-btn">↗</div>
+    </div>
+      <div class="profile">
+        <div class="avatar">
+          <img src="https://i.pinimg.com/originals/59/45/ef/5945efa4016217a7ec072ffbb1f21f71.jpg"/>
+        </div>
+        <div class="name">madhavi</div>
+
+        <!-- ⭐ NEW FOLLOW BUTTON -->
+        <button class="follow-btn" id="followBtn">Follow</button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- POPUP COMMENT SECTION -->
+  <div class="comment-popup" id="popup">
+    <div class="popup-header">
+      <span>Comments</span>
+      <button id="closePopup">✖</button>
+    </div>
+
+    <div class="popup-comments" id="popupComments"></div>
+
+    <div class="popup-input">
+      <input type="text" id="commentInput" placeholder="Add a comment...">
+      <button id="sendComment">Post</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
